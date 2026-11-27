@@ -1,0 +1,54 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.25.0",
+    "script_metadata_hash": null
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": "1d0db38904205bec4d6f6f6a1f6cec3e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "MJUe",
+      "code_hash": "7e064e33a6e0408ae2c4cb323078b1f8",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"top-level-requirements\">Top Level Requirements</h2>\n<table>\n<thead>\n<tr>\n<th>Parameter</th>\n<th>Target</th>\n<th>Notes</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Bandwidth</td>\n<td>10 mHz</td>\n<td></td>\n</tr>\n<tr>\n<td>Channels</td>\n<td>1</td>\n<td></td>\n</tr>\n<tr>\n<td>Sample Rate</td>\n<td>100 MSPS</td>\n<td></td>\n</tr>\n<tr>\n<td>Vertical Range</td>\n<td>10 mV/div - 5 V/div</td>\n<td></td>\n</tr>\n<tr>\n<td>Input impedance</td>\n<td>1M<marimo-tex class=\"arithmatex\">||(\\Omega||)</marimo-tex>, 15 pF</td>\n<td>Compatible with standard 10x probes</td>\n</tr>\n<tr>\n<td>Coupling</td>\n<td>AC/DC</td>\n<td></td>\n</tr>\n<tr>\n<td>Max Safe Input</td>\n<td><marimo-tex class=\"arithmatex\">||(\\pm||)</marimo-tex> 50 V, No mains</td>\n<td></td>\n</tr>\n<tr>\n<td>Record Length</td>\n<td>100s of k samples</td>\n<td>520 KB SRAM</td>\n</tr>\n<tr>\n<td>Display</td>\n<td>Stream to laptop over USB at 1 MB/s</td>\n<td></td>\n</tr>\n</tbody>\n</table></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "JGVq",
+      "code_hash": "3e4d16af4334817e3273036ec8b67bb8",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"adc-mcu-selection\">ADC &amp; MCU Selection</h2>\n<span class=\"paragraph\">MCU: <a href=\"https://pip-assets.raspberrypi.com/categories/1214-rp2350/documents/RP-008374-DS-1-rp2350-product-brief.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">RP2354B</a></span>\n<span class=\"paragraph\">ADC: <a href=\"https://www.digikey.com/en/products/detail/texas-instruments/ADC08100CIMTC-NOPB/355378\" rel=\"noopener noreferrer\" target=\"_blank\">ADC08100CIMTC/NOPB</a></span>\n<h2 id=\"gain-plan\">Gain Plan</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "fotz",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    }
+  ]
+}

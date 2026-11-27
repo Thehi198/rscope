@@ -1,0 +1,15 @@
+# KiCad 10 local history: its own git repo, rewritten on every autosave.
+# Must stay out of the project repo or git treats it as an embedded repo.
+.history/
+
+# Copies of the local-history repo from the Nov 17 recovery (one corrupted,
+# one raw git internals not named .git). The recovered .kicad_* files stay tracked.
+_history_damaged_*/
+_recovered_*/history-git-copy/
+
+# KiCad lock, cache and autosave files
+~*.lck
+fp-info-cache
+*-backups/
+_autosave-*
+\#auto_saved_files\#

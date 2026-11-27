@@ -1,0 +1,10 @@
+[MCU.kicad_sch] L1: Footprint '' -> 'scope:L_Abracon_AOTA-B201610S3R3-101-T'
+[MCU.kicad_sch] D2: Footprint '' -> 'LED_SMD:LED_0805_2012Metric'
+[MCU.kicad_sch] X1: Footprint '' -> 'scope:Oscillator_SMD_IQD_IQXO-791-4Pin_2.5x2.0mm'
+[power.kicad_sch] D1: Footprint '' -> 'LED_SMD:LED_0805_2012Metric'
+[AA_Filter.kicad_sch] L2: Footprint '' -> 'Inductor_SMD:L_0603_1608Metric'
+[AA_Filter.kicad_sch] L3: Footprint '' -> 'Inductor_SMD:L_0603_1608Metric'
+[Input.kicad_sch] R40: Footprint '' -> 'Resistor_SMD:R_1206_3216Metric'
+[PGA.kicad_sch] delete second (pin "5") entry of the U1 instance
+[PGA.kicad_sch] removed hidden NC pin 5 from OPA699xD
+[scope.kicad_sym] removed hidden NC pin 5 from OPA699xD

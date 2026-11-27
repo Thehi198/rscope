@@ -1,0 +1,199 @@
+(footprint "Oscillator_SMD_IQD_IQXO-791-4Pin_2.5x2.0mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "IQD IQXO-791 HCMOS clock oscillator, 2.5x2.0x1.0 mm, 4 pads. Pad 1 enable (open = enabled), 2 GND, 3 output, 4 +Vs. Land pattern from the IQD data sheet.")
+	(tags "oscillator IQD IQXO-791 2520")
+	(property "Reference" "REF**"
+		(at 0 -2.3 0)
+		(layer "F.SilkS")
+		(uuid "c5602df6-ae56-426b-8838-fec3599f20a6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Oscillator_SMD_IQD_IQXO-791-4Pin_2.5x2.0mm"
+		(at 0 2.4 0)
+		(layer "F.Fab")
+		(uuid "981b54cd-c9a9-4d53-8d30-e33b319c8aa5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.iqdfrequencyproducts.com/products/details/iqxo-791-12-12.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3e3ee07d-0d1d-4753-8fe2-02d542bffe5f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "2.5 x 2.0 mm HCMOS oscillator"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0daabb7b-5d9e-494e-a707-c917b693eb60")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.35 -1.36)
+		(end 1.35 -1.36)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e9dfd40e-b66b-4bf8-b8de-8499f853be5c")
+	)
+	(fp_line
+		(start -1.35 1.36)
+		(end 1.35 1.36)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d4f1cb2d-5cc0-4a34-90ac-e2139cca14ec")
+	)
+	(fp_circle
+		(center -1.75 0.675)
+		(end -1.63 0.675)
+		(stroke
+			(width 0.01)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "54cc4bae-d335-46b8-9cbc-5e04fbb8f4e9")
+	)
+	(fp_rect
+		(start -1.6 -1.35)
+		(end 1.6 1.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "e9a3f0f2-7bf2-4ac9-ab11-77aeef12a491")
+	)
+	(fp_line
+		(start -1.25 -1)
+		(end 1.25 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0a7415f9-6bb5-4567-97dc-6499441da421")
+	)
+	(fp_line
+		(start 1.25 -1)
+		(end 1.25 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b197335f-45d0-4abf-81b1-ac3577b47f66")
+	)
+	(fp_line
+		(start 1.25 1)
+		(end -0.75 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6e7052f8-5c78-4c94-8e98-c16013b8d09b")
+	)
+	(fp_line
+		(start -0.75 1)
+		(end -1.25 0.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6dd41fb1-8947-4b80-b739-02878043fbce")
+	)
+	(fp_line
+		(start -1.25 0.5)
+		(end -1.25 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "cd5798d0-5c6a-4adf-bf9c-ef5fa37d988b")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "c86c9e01-ddc4-4fe9-b600-5759223418ae")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -0.85 0.675)
+		(size 1 0.85)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "54543279-86d6-4ddb-b08a-185f1b9105eb")
+	)
+	(pad "2" smd roundrect
+		(at 0.85 0.675)
+		(size 1 0.85)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "b578c2ed-6071-4b8e-8511-797c7c0ebc17")
+	)
+	(pad "3" smd roundrect
+		(at 0.85 -0.675)
+		(size 1 0.85)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "e653cfa3-cf7c-464a-9def-b3587d6c7755")
+	)
+	(pad "4" smd roundrect
+		(at -0.85 -0.675)
+		(size 1 0.85)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "e72ae1b7-821b-4ac5-950d-7fb35e188ae5")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/Crystal_SMD_2520-4Pin_2.5x2.0mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

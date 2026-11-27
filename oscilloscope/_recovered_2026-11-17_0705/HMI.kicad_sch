@@ -1,0 +1,18 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "5696d523-9d69-485b-9dcd-eef586ae81f1")
+	(paper "A4")
+	(lib_symbols)
+	(text "This is an extension board to add roteary encoders and buttons to provide easier user input for oscilloscope functions.\nI will pursue it if i have time and budget"
+		(exclude_from_sim no)
+		(at 144.018 94.488 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "3b8dd041-3ee7-4279-b7d3-23440c6b4d3d")
+	)
+)

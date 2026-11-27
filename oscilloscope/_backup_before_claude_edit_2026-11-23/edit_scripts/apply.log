@@ -1,0 +1,83 @@
+[root] inline R83 at #PWR045 P=(193.04, 24.13) -> Q=(193.04, 16.51); neighbours in corridor: [('wire', (193.04, 25.4)), ('wire-cross', (193.04, 25.4), (196.85, 25.4)), ('wire', (193.04, 25.4)), ('wire', (193.04, 25.4)), ('wire-cross', (193.04, 26.67), (193.04, 25.4))]
+[root] move #PWR045 by (0.0,-7.62)
+[root] add R83 at (193.04, 20.32) rot 0 value 0.33
+[root] lib symbol added: Connector_Generic:Conn_01x02
+[root] add J7 at (231.14, 30.48) rot 0 value Bench_5V
+[root] add #PWR0203 at (220.98, 27.94) rot 0
+[root] add #PWR0204 at (220.98, 35.56) rot 0
+[root] J7 neighbours: []
+[power] R72: value 1.21M -> 243k
+[power] R73: value 499 -> 100k
+[power] R76: value 100k -> 200k
+[power] R77: value 30k -> 100k
+[power] inline R84 at #PWR024 P=(82.55, 64.77) -> Q=(82.55, 57.15); neighbours in corridor: []
+[power] move #PWR024 by (0.0,-7.62)
+[power] add R84 at (82.55, 60.96) rot 0 value 0
+[power] inline R85 at #PWR029 P=(82.55, 92.71) -> Q=(82.55, 85.09); neighbours in corridor: []
+[power] move #PWR029 by (0.0,-7.62)
+[power] add R85 at (82.55, 88.9) rot 0 value 0
+[power] inline R86 at #PWR053 P=(156.21, 60.96) -> Q=(148.59, 60.96); neighbours in corridor: []
+[power] move #PWR053 by (-7.62,0.0)
+[power] add R86 at (152.4, 60.96) rot 90 value 0.47
+[power] inline R90 at #PWR034 P=(116.84, 95.25) -> Q=(124.46, 95.25); neighbours in corridor: [('wire', (115.57, 95.25)), ('wire-cross', (111.76, 95.25), (115.57, 95.25)), ('wire', (115.57, 95.25)), ('wire-cross', (115.57, 92.71), (115.57, 95.25)), ('wire', (115.57, 95.25))]
+[power] move #PWR034 by (7.62,0.0)
+[power] add R90 at (120.65, 95.25) rot 90 value 0
+[power] add TP27 at (60.96, 132.08) rot 180
+[power] add TP28 at (60.96, 139.7) rot 180
+[power] add TP30 at (60.96, 147.32) rot 180
+[power] add #PWR0208 at (66.04, 147.32) rot 0
+[power] Power TP block neighbours: []
+[pga] R60: value 2.05k -> 1.82k
+[pga] R64: value 1.64 -> 1.74k
+[pga] R70: value 15.4k -> 14k
+[adc] lib symbol added: Connector:TestPoint_Flag
+[adc] inline R88 at #PWR04 P=(45.72, 162.56) -> Q=(45.72, 154.94); neighbours in corridor: []
+[adc] move #PWR04 by (0.0,-7.62)
+[adc] add R88 at (45.72, 158.75) rot 0 value 0
+[adc] add TP15 at (109.22, 143.51) rot 180
+[adc] add TP16 at (109.22, 151.13) rot 180
+[adc] add TP17 at (109.22, 158.75) rot 180
+[adc] add TP18 at (109.22, 166.37) rot 180
+[adc] add TP19 at (147.32, 143.51) rot 180
+[adc] add TP20 at (147.32, 151.13) rot 180
+[adc] add TP29 at (147.32, 158.75) rot 180
+[adc] add TP31 at (147.32, 166.37) rot 180
+[adc] add #PWR0205 at (152.4, 166.37) rot 0
+[adc] ADC TP block neighbours: []
+[drv] inline R89 at #PWR074 P=(96.52, 45.72) -> Q=(96.52, 38.1); neighbours in corridor: []
+[drv] move #PWR074 by (0.0,-7.62)
+[drv] add R89 at (96.52, 41.91) rot 0 value 0
+[mcu] lib symbol added: Connector:TestPoint_Flag
+[mcu] add R87 at (60.96, 241.3) rot 90 value 0
+[mcu] add #PWR0201 at (54.61, 238.76) rot 0
+[mcu] add #PWR0202 at (67.31, 238.76) rot 0
+[mcu] add TP21 at (50.8, 165.1) rot 180
+[mcu] add TP22 at (50.8, 172.72) rot 180
+[mcu] add TP23 at (50.8, 180.34) rot 180
+[mcu] add TP24 at (50.8, 187.96) rot 180
+[mcu] add TP25 at (50.8, 195.58) rot 180
+[mcu] add TP26 at (50.8, 208.28) rot 180
+[mcu] add #PWR0206 at (55.88, 208.28) rot 0
+[mcu] add TP32 at (50.8, 215.9) rot 180
+[mcu] add #PWR0207 at (55.88, 215.9) rot 0
+[mcu] MCU TP block neighbours: []
+[mcu] GND value-text x positions near the caps: min 99.06
+[mcu] fields of C19 moved
+[mcu] fields of C40 moved
+[mcu] fields of C41 moved
+[mcu] fields of C42 moved
+[mcu] fields of C43 moved
+[mcu] fields of C44 moved
+[mcu] fields of C45 moved
+[mcu] fields of C48 moved
+[mcu] fields of C49 moved
+[mcu] fields of C50 moved
+[mcu] fields of C51 moved
+[mcu] fields of C52 moved
+[mcu] fields of C53 moved
+[mcu] fields of C54 moved
+[mcu] fields of L1 moved
+[inp] lib symbol added: Connector:TestPoint_Flag
+[inp] add TP33 at (104.14, 104.14) rot 180
+[inp] add #PWR0209 at (109.22, 104.14) rot 0
+[inp] Input TP neighbours: []

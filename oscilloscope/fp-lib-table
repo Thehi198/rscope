@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "scope") (type "KiCad") (uri "${KIPRJMOD}/scope.pretty") (options "") (descr "Oscilloscope project footprints"))
+)

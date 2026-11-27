@@ -1,0 +1,218 @@
+(footprint "BNC_Amphenol_031-5431-10RFX_Horizontal"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "BNC jack, right angle, through hole, bulkhead rear mount, 50 ohm, 1 GHz, 500 V rms, Amphenol RF 031-5431-10RFX (B6252H5-NPP3G-50), https://www.amphenolrf.com/en-us/part/031-5431-10rfx/1887/")
+	(tags "BNC Amphenol RF coaxial right angle horizontal")
+	(property "Reference" "REF**"
+		(at 0 3.35 0)
+		(layer "F.SilkS")
+		(uuid "fa8ffdd6-8acd-4cd5-9e1d-88266a4dbb2b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "BNC_Amphenol_031-5431-10RFX_Horizontal"
+		(at 0 4.95 0)
+		(layer "F.Fab")
+		(uuid "f9f40e5f-83fc-449e-86e8-5b9f1cee3fa1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.amphenolrf.com/en-us/part/031-5431-10rfx/1887/"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "daecd2fd-884d-4faa-942a-a0f5b080f4f4")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "05e043c9-a8bf-4521-adb6-106800223c8e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -7.36 1.46)
+		(end -7.36 -12.45)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "abebf1ab-4143-473b-bbe1-4bbee9c6a369")
+	)
+	(fp_line
+		(start -7.36 1.46)
+		(end -3.79 1.46)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4a130446-8f69-449d-80c7-ca47d0e72451")
+	)
+	(fp_line
+		(start 1.25 1.46)
+		(end 7.36 1.46)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c1524a89-4a6b-4121-bdbf-b9b835c00d8e")
+	)
+	(fp_line
+		(start 7.36 1.46)
+		(end 7.36 -12.45)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fdc2e8d7-b4f8-41c3-ba1a-aeee0d45e45d")
+	)
+	(fp_line
+		(start -9.25 -12.45)
+		(end 9.25 -12.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Cmts.User")
+		(uuid "e5d73a63-bb11-4031-99d8-2985b6825a19")
+	)
+	(fp_rect
+		(start -7.5 -33.6)
+		(end 7.5 1.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "34be75ff-e807-4c90-a946-9b2b819117c4")
+	)
+	(fp_rect
+		(start -7.25 -12.45)
+		(end 7.25 1.35)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "ef2ae035-fcfe-48b8-94aa-57a40084f739")
+	)
+	(fp_rect
+		(start -6.35 -21.35)
+		(end 6.35 -12.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "cbbc25b8-3427-4ddc-91a5-0459a024ce8c")
+	)
+	(fp_rect
+		(start -4.85 -33.35)
+		(end 4.85 -21.35)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "7cefb042-8407-40ed-a877-4131fc65d34c")
+	)
+	(fp_text user "panel face"
+		(at 9.45 -13.35 0)
+		(layer "Cmts.User")
+		(uuid "a31baf20-98dd-4c0e-91b0-bac02a58872a")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -8.225 0)
+		(layer "F.Fab")
+		(uuid "f7baa7a8-f1dd-47c5-bade-adcced6cb31c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at 0 0)
+		(size 1.6 2.5)
+		(drill 0.89)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.25)
+		(uuid "3e9f7bbe-788a-40a7-b785-bae17064da95")
+	)
+	(pad "2" thru_hole oval
+		(at -5.08 -5.08)
+		(size 3.5 7)
+		(drill 2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ea208f18-9f2b-4a37-803b-ea61b05196ba")
+	)
+	(pad "2" thru_hole oval
+		(at -2.54 0)
+		(size 1.6 2.5)
+		(drill 0.89)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "be12cfc3-bd1c-43eb-9e2a-e5cc372544cf")
+	)
+	(pad "2" thru_hole oval
+		(at 5.08 -5.08)
+		(size 3.5 7)
+		(drill 2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e7393d58-26e0-4e99-9d05-e483d1414682")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/BNC_Amphenol_B6252HB-NPP3G-50_Horizontal.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,15 @@
+LTspice 26.0.2 for Windows
+Circuit: C:\users\arao\Documents\electronics\oscilloscope\Design\filter.net
+Start Time: Tue Nov 10 16:56:41 2026
+solver = Normal
+Maximum thread count: 22
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 0.028 seconds.
+
+Files loaded:
+C:\users\arao\Documents\electronics\oscilloscope\Design\filter.net
+C:\users\arao\AppData\Local\LTspice\lib\sub\UniversalOpAmp1.lib
+

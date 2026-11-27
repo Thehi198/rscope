@@ -1,0 +1,23 @@
+[ADC_Driver.kicad_sch] embedded scope:THS4541xRGT: pin 17 EP added to unit 2
+[ADC_Driver.kicad_sch] delete embedded stray symbol THS4541xRGT_1
+[ADC_Driver.kicad_sch] delete lib_name THS4541xRGT_1 on U12 unit A
+[ADC_Driver.kicad_sch] U12 unit B: instance pin 17 added
+[ADC_Driver.kicad_sch] delete label V_s on the PD pin
+[ADC_Driver.kicad_sch] hierarchical label PGOOD (input) at (138.43, 91.44)
+[ADC_Driver.kicad_sch] add C57 at (120.65, 52.07) rot 0 value 0.1u
+[ADC_Driver.kicad_sch] add #PWR0212 at (120.65, 55.88) rot 0
+[ADC_Driver.kicad_sch] add C58 at (133.35, 52.07) rot 0 value 2.2u
+[ADC_Driver.kicad_sch] add #PWR0213 at (133.35, 55.88) rot 0
+[power.kicad_sch] move C23 by (-2.54,0)
+[power.kicad_sch] move #PWR054 by (-2.54,0)
+[power.kicad_sch] delete wire (156.21, 60.96)-(160.02, 60.96)
+[power.kicad_sch] delete wire (160.02, 60.96)-(163.83, 60.96)
+[power.kicad_sch] delete wire (160.02, 71.12)-(160.02, 68.58)
+[power.kicad_sch] delete junction (160.02, 60.96)
+[power.kicad_sch] hierarchical label PGOOD (output) at (166.37, 50.8)
+[power.kicad_sch] add R98 at (161.29, 46.99) rot 0 value 10k
+[power.kicad_sch] add #PWR0214 at (161.29, 43.18) rot 0
+[MCU.kicad_sch] delete no-connect flag on GPIO28
+[MCU.kicad_sch] hierarchical label PGOOD (input) at (196.85, 181.61)
+[oscilloscope.kicad_sch] sheet pins PGOOD on Power, ADC_Driver, MCU and three wires
+[scope.kicad_sym] THS4541xRGT: pin 17 EP added to unit 2
