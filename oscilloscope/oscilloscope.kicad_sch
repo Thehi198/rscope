@@ -1296,12 +1296,6 @@
 		(uuid "89977d40-c179-4202-91d9-e9089c9875d2")
 	)
 	(junction
-		(at 99.06 82.55)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "89f88ac4-c777-4193-9407-d07cfcbe129a")
-	)
-	(junction
 		(at 168.91 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1338,6 +1332,16 @@
 			(type default)
 		)
 		(uuid "01afaa8b-7b4d-476d-9bdb-8fb792fa056e")
+	)
+	(wire
+		(pts
+			(xy 173.99 95.25) (xy 99.06 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "026c1346-5f70-43a9-9ba3-9bcf59c5664a")
 	)
 	(wire
 		(pts
@@ -1501,7 +1505,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 80.01) (xy 173.99 80.01)
+			(xy 54.61 82.55) (xy 173.99 82.55)
 		)
 		(stroke
 			(width 0)
@@ -1761,7 +1765,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 82.55) (xy 173.99 82.55)
+			(xy 99.06 78.74) (xy 173.99 78.74)
 		)
 		(stroke
 			(width 0)
@@ -1891,6 +1895,16 @@
 	)
 	(wire
 		(pts
+			(xy 99.06 95.25) (xy 99.06 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abf0b49e-1f59-4362-b2fa-92567485e2f9")
+	)
+	(wire
+		(pts
 			(xy 220.98 30.48) (xy 220.98 27.94)
 		)
 		(stroke
@@ -1981,7 +1995,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 55.88) (xy 99.06 82.55)
+			(xy 99.06 55.88) (xy 99.06 78.74)
 		)
 		(stroke
 			(width 0)
@@ -2171,33 +2185,13 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 116.84) (xy 54.61 80.01)
+			(xy 54.61 116.84) (xy 54.61 82.55)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "ff893b11-5cf4-4383-87f7-64ed84f9a842")
-	)
-	(wire
-		(pts
-			(xy 99.06 82.55) (xy 99.06 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ff964a96-144f-4839-a09c-341b16919191")
-	)
-	(label "PGOOD"
-		(at 118.11 82.55 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9cf7e627-dbfe-46e7-a8c8-84b789c30514")
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -3870,7 +3864,7 @@
 			)
 		)
 		(pin "CALPWM" input
-			(at 173.99 80.01 180)
+			(at 173.99 82.55 180)
 			(uuid "bf40a9f8-bd0e-4311-8a86-316a235390ea")
 			(effects
 				(font
@@ -3940,8 +3934,18 @@
 			)
 		)
 		(pin "PGOOD" input
-			(at 173.99 82.55 180)
+			(at 173.99 78.74 180)
 			(uuid "9b89bc00-00e8-44e5-807e-304489470b97")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ADCDEN" input
+			(at 173.99 95.25 180)
+			(uuid "fc876b7c-a56f-4add-9154-c2312ea399ae")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4293,9 +4297,9 @@
 				(justify left)
 			)
 		)
-		(pin "PGOOD" input
+		(pin "EN" input
 			(at 99.06 99.06 90)
-			(uuid "2e364611-71a6-4b2d-a679-68dd1d5622a4")
+			(uuid "64f9b457-d462-4a42-a4a7-bb5a7e72fde7")
 			(effects
 				(font
 					(size 1.27 1.27)

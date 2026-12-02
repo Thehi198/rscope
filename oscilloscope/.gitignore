@@ -13,3 +13,7 @@ fp-info-cache
 *-backups/
 _autosave-*
 \#auto_saved_files\#
+
+# Fab outputs (Gerbers, drill files) and their zip; regenerate from the PCB
+/assets/
+/assets.zip

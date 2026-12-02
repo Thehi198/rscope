@@ -1,0 +1,5 @@
+(version 1)
+(version 1)
+(rule "VREG_LX through cap gap"
+	(condition "A.NetName == 'Net-(U2-VREG_LX)' || B.NetName == 'Net-(U2-VREG_LX)'")
+	(constraint clearance (min 0.15 mm)))

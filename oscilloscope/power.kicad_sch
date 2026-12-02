@@ -2030,6 +2030,12 @@
 		(uuid "3175fba7-22f4-4b5a-aa4e-ffd154aa2223")
 	)
 	(junction
+		(at 124.46 67.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3ba57b69-2fa0-4999-bb93-9e82e6e30bc7")
+	)
+	(junction
 		(at 234.95 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2523,6 +2529,16 @@
 	)
 	(wire
 		(pts
+			(xy 124.46 57.15) (xy 124.46 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e04b227-310d-414c-b307-f882d13ee0e0")
+	)
+	(wire
+		(pts
 			(xy 224.79 107.95) (xy 224.79 110.49)
 		)
 		(stroke
@@ -2590,6 +2606,16 @@
 			(type default)
 		)
 		(uuid "80b50ffa-24ff-4b26-b1de-8b454a2694ba")
+	)
+	(wire
+		(pts
+			(xy 124.46 67.31) (xy 125.73 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "869dfc33-c904-455f-9bed-d6e36b4131e6")
 	)
 	(wire
 		(pts
@@ -2723,7 +2749,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 67.31) (xy 125.73 67.31)
+			(xy 121.92 67.31) (xy 124.46 67.31)
 		)
 		(stroke
 			(width 0)
@@ -6745,6 +6771,85 @@
 			(project "oscilloscope"
 				(path "/8f5cc071-3222-45de-8504-9a2a68a61287/26f9589c-e4da-4b82-ac92-6e1bee188ef9"
 					(reference "#PWR025")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Flag")
+		(at 124.46 57.15 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d395578d-ca6a-4bc0-a10d-47f5bfe4dc30")
+		(property "Reference" "TP33"
+			(at 116.84 54.4829 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint_Flag"
+			(at 116.84 57.0229 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 119.38 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point (alternative flag-style design)"
+			(at 124.46 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a7a4632f-2132-42e2-a966-8f19057af461")
+		)
+		(instances
+			(project "oscilloscope"
+				(path "/8f5cc071-3222-45de-8504-9a2a68a61287/26f9589c-e4da-4b82-ac92-6e1bee188ef9"
+					(reference "TP33")
 					(unit 1)
 				)
 			)

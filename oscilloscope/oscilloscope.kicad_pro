@@ -543,7 +543,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "assets/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
@@ -688,7 +688,7 @@
         "uuid": "8f5cc071-3222-45de-8504-9a2a68a61287"
       }
     ],
-    "used_designators": "#PWR1-7,#PWR12-66,#PWR77-120,ADC3908S1-3,C1-54,D1-4,H1-5,J1-8,L1-2,R1-4,R21-82,R91-95,R49.10,S1-2,TP1-14,TP34,U1-13,X1-2",
+    "used_designators": "#PWR1-7,#PWR12-66,#PWR77-122,ADC3908S1-3,C1-54,C63-64,D1-4,H1-5,J1-8,L1-2,R1-4,R16,R21-82,R87,R91-95,R49.10,S1-2,TP1-14,TP33-34,U1-13,X1-2",
     "variants": []
   },
   "sheets": [

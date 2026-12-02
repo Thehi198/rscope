@@ -1124,7 +1124,7 @@
 	)
 	(text "Ensure that this is tied to GPIO instead of PGOOD"
 		(exclude_from_sim no)
-		(at 104.902 92.202 0)
+		(at 94.742 91.694 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1312,7 +1312,7 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 91.44) (xy 143.51 91.44)
+			(xy 124.46 91.44) (xy 127 91.44)
 		)
 		(stroke
 			(width 0)
@@ -1512,6 +1512,16 @@
 	)
 	(wire
 		(pts
+			(xy 134.62 91.44) (xy 143.51 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9a78bbf-9a91-47bd-9f1d-7c67d35d26cb")
+	)
+	(wire
+		(pts
 			(xy 172.72 77.47) (xy 167.64 77.47)
 		)
 		(stroke
@@ -1552,9 +1562,9 @@
 		)
 		(uuid "7fdd607f-5fd2-44ff-b3bd-96024c61dce0")
 	)
-	(hierarchical_label "PGOOD"
+	(hierarchical_label "EN"
 		(shape input)
-		(at 138.43 91.44 180)
+		(at 124.46 91.44 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2195,6 +2205,85 @@
 			(project "oscilloscope"
 				(path "/8f5cc071-3222-45de-8504-9a2a68a61287/59071ace-0fa5-4161-961a-017dd8ba04e6"
 					(reference "#PWR065")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 130.81 91.44 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "56f2b92d-697b-4dbe-8b59-8657265656ee")
+		(property "Reference" "R87"
+			(at 135.382 92.71 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 135.382 95.25 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 130.81 93.218 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 130.81 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "42dd1621-8289-4b86-8c5a-0b4a766534e8")
+		)
+		(pin "1"
+			(uuid "22af1024-3e35-445b-9a4a-b4ab9eec29cc")
+		)
+		(instances
+			(project "oscilloscope"
+				(path "/8f5cc071-3222-45de-8504-9a2a68a61287/59071ace-0fa5-4161-961a-017dd8ba04e6"
+					(reference "R87")
 					(unit 1)
 				)
 			)

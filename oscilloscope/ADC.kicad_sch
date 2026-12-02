@@ -1532,7 +1532,7 @@
 		)
 		(uuid "7cc98a84-4885-4691-b9d4-d937aa20e0f6")
 	)
-	(text "Clk 3.3v -> 1.7v centered at 0.9v"
+	(text "Clk 3.3v -> 0v to 1.8v DC coupled"
 		(exclude_from_sim no)
 		(at 39.878 54.864 0)
 		(effects
@@ -3805,7 +3805,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "27cff0a6-250c-4a66-b8bb-06bf437ef69e")
 		(property "Reference" "R1"
@@ -4520,86 +4520,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 53.34 38.1 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4140e695-b1b2-4557-b020-9597588ad4e5")
-		(property "Reference" "C7"
-			(at 53.34 30.48 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0.1u"
-			(at 53.34 33.02 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 57.15 37.1348 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 53.34 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 53.34 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a12cc4d3-557a-43c4-917d-4b3892829bb2")
-		)
-		(pin "2"
-			(uuid "046a013c-c00e-4937-8d0e-8bbf211804c7")
-		)
-		(instances
-			(project "oscilloscope"
-				(path "/8f5cc071-3222-45de-8504-9a2a68a61287/b1ca3511-2b15-42be-82ac-d10752ab6580"
-					(reference "C7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 54.61 95.25 0)
 		(unit 1)
@@ -5255,7 +5175,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1.2k"
+		(property "Value" "560"
 			(at 64.77 44.4499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6421,6 +6341,86 @@
 			(project "oscilloscope"
 				(path "/8f5cc071-3222-45de-8504-9a2a68a61287/b1ca3511-2b15-42be-82ac-d10752ab6580"
 					(reference "R20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 53.34 38.1 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "967ca499-38a3-43b8-a1f2-7cf69883b2fe")
+		(property "Reference" "R16"
+			(at 53.34 31.75 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 53.34 34.29 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 53.34 39.878 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 53.34 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d2955cc1-cf8a-41b2-9564-555c57566b1e")
+		)
+		(pin "2"
+			(uuid "c25a516a-ed92-48fa-b29e-54eb8df0cbc2")
+		)
+		(instances
+			(project "oscilloscope"
+				(path "/8f5cc071-3222-45de-8504-9a2a68a61287/b1ca3511-2b15-42be-82ac-d10752ab6580"
+					(reference "R16")
 					(unit 1)
 				)
 			)

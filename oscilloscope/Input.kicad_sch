@@ -756,6 +756,185 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:C_Trim"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 1.524 -2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "C_Trim"
+				(at 3.048 -3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Trimmable capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "trimmer variable capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_Trim_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 2.54) (xy -1.27 -2.54)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 2.54) (xy 0.381 3.048)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 2.54) (xy 2.159 2.032)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_Trim_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 3.048)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 3.048)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -1582,6 +1761,12 @@
 		(uuid "09bf52eb-bd6d-404b-acc8-b510f10144f9")
 	)
 	(junction
+		(at 87.63 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6b51aef9-80e3-4f39-9977-ed4ccaef351b")
+	)
+	(junction
 		(at 77.47 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1665,6 +1850,16 @@
 	)
 	(wire
 		(pts
+			(xy 193.04 105.41) (xy 196.85 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16ace617-462b-47da-a0a2-c71f1f2fdc65")
+	)
+	(wire
+		(pts
 			(xy 77.47 76.2) (xy 77.47 80.01)
 		)
 		(stroke
@@ -1695,7 +1890,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 66.04) (xy 96.52 66.04)
+			(xy 77.47 66.04) (xy 87.63 66.04)
 		)
 		(stroke
 			(width 0)
@@ -1805,6 +2000,26 @@
 	)
 	(wire
 		(pts
+			(xy 87.63 66.04) (xy 87.63 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8dafdbcc-e8b6-4912-aeb7-a6e41857f3eb")
+	)
+	(wire
+		(pts
+			(xy 87.63 76.2) (xy 87.63 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "935ae839-89b6-4143-b090-14cabadfac53")
+	)
+	(wire
+		(pts
 			(xy 186.69 107.95) (xy 186.69 109.22)
 		)
 		(stroke
@@ -1905,7 +2120,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 105.41) (xy 186.69 105.41)
+			(xy 182.88 105.41) (xy 185.42 105.41)
 		)
 		(stroke
 			(width 0)
@@ -1922,6 +2137,16 @@
 			(type default)
 		)
 		(uuid "d4bf9a77-5a15-451f-ad4b-71ed748016d3")
+	)
+	(wire
+		(pts
+			(xy 87.63 66.04) (xy 96.52 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5c1391d-aa05-4f86-aa42-d045b18dc5f7")
 	)
 	(wire
 		(pts
@@ -1985,7 +2210,7 @@
 	)
 	(hierarchical_label "ICAL"
 		(shape input)
-		(at 186.69 105.41 0)
+		(at 196.85 105.41 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2038,7 +2263,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+		(property "Footprint" "scope:ProbeCal_Keystone_5010-5014_x2_P5.08mm"
 			(at 177.8 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -2081,6 +2306,88 @@
 			(project "oscilloscope"
 				(path "/8f5cc071-3222-45de-8504-9a2a68a61287/b3f0dce1-6751-4978-9c7b-58db6dd463d0"
 					(reference "J8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Trim")
+		(at 87.63 72.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "13aa34c1-85df-4433-aced-2d164fb04bda")
+		(property "Reference" "C17"
+			(at 91.44 70.8659 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C_Trim"
+			(at 91.44 73.4059 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_Trimmer_Voltronics_JZ"
+			(at 87.63 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 87.63 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Trimmable capacitor"
+			(at 87.63 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "be6df134-879f-4cea-8b87-51f1f789ca04")
+		)
+		(pin "1"
+			(uuid "bd21c663-0836-4859-abf4-aefcbf3183c6")
+		)
+		(instances
+			(project "oscilloscope"
+				(path "/8f5cc071-3222-45de-8504-9a2a68a61287/b3f0dce1-6751-4978-9c7b-58db6dd463d0"
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -2408,11 +2715,10 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
+		(dnp yes)
 		(uuid "75f74eb4-7eff-4561-8def-b152cf3ab78d")
 		(property "Reference" "C28"
-			(at 81.28 71.1199 0)
+			(at 70.612 85.344 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2423,7 +2729,7 @@
 			)
 		)
 		(property "Value" "10p C0G 100V"
-			(at 81.28 73.6599 0)
+			(at 70.612 87.884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2716,6 +3022,84 @@
 			(project "oscilloscope"
 				(path "/8f5cc071-3222-45de-8504-9a2a68a61287/b3f0dce1-6751-4978-9c7b-58db6dd463d0"
 					(reference "R69")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 87.63 80.01 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7fec0219-e09d-40af-84dc-21b98e4ed6af")
+		(property "Reference" "#PWR0122"
+			(at 87.63 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 87.63 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 87.63 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 87.63 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 87.63 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6b613f7c-80fe-407c-b823-9dc0405d8f45")
+		)
+		(instances
+			(project "oscilloscope"
+				(path "/8f5cc071-3222-45de-8504-9a2a68a61287/b3f0dce1-6751-4978-9c7b-58db6dd463d0"
+					(reference "#PWR0122")
 					(unit 1)
 				)
 			)
@@ -3844,6 +4228,85 @@
 			(project "oscilloscope"
 				(path "/8f5cc071-3222-45de-8504-9a2a68a61287/b3f0dce1-6751-4978-9c7b-58db6dd463d0"
 					(reference "C46")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 189.23 105.41 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ff7d0116-5f84-4258-94cc-98e98626ea51")
+		(property "Reference" "R99"
+			(at 189.23 99.06 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at 189.23 101.6 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 189.23 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 189.23 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 189.23 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1e35d4ca-046a-47f6-871f-6de44710746b")
+		)
+		(pin "1"
+			(uuid "ca1de1c7-8ccc-4d73-a125-ab5e3747fa6f")
+		)
+		(instances
+			(project "oscilloscope"
+				(path "/8f5cc071-3222-45de-8504-9a2a68a61287/b3f0dce1-6751-4978-9c7b-58db6dd463d0"
+					(reference "R99")
 					(unit 1)
 				)
 			)

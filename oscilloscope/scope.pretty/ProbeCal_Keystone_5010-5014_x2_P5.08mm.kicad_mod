@@ -1,0 +1,218 @@
+(footprint "ProbeCal_Keystone_5010-5014_x2_P5.08mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Probe compensation output: two Keystone 5010-5014 multipurpose test loops 5.08 mm apart. Pad 1 = GND (Keystone 5011, black), pad 2 = CAL (Keystone 5014 yellow or 5012 white). Origin midway between the loops, so a 1x02 2.54 mm header placed at 180 deg keeps pad 2 where header pin 2 was. http://www.keyelco.com/product-pdf.cfm?p=1319")
+	(tags "Through Hole Mount Test Points probe compensation calibration")
+	(property "Reference" "REF**"
+		(at 0 -5.3 0)
+		(layer "F.SilkS")
+		(uuid "d4a95905-b656-4c57-97fe-7584b4e8bdd4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "ProbeCal_Keystone_5010-5014_x2_P5.08mm"
+		(at 0 5.3 0)
+		(layer "F.Fab")
+		(uuid "8da5f10d-33f8-40e6-84aa-aa3a379087dd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "41009ca7-7135-471d-8ef4-3ed3b6f35b27")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "52d49483-f411-4de7-b560-b11e95aa7479")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center 0 -2.54)
+		(end 1.75 -2.54)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "8b279d8d-10c3-4ff7-8a6e-9c2fbc9b19e1")
+	)
+	(fp_circle
+		(center 0 -2.54)
+		(end 2 -2.54)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "ffc1d7ad-ac38-4681-82a1-dfb7ede5fa15")
+	)
+	(fp_rect
+		(start -1.25 -2.94)
+		(end 1.25 -2.14)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "611f27a1-f746-4793-b932-9d6063331279")
+	)
+	(fp_circle
+		(center 0 -2.54)
+		(end 1.6 -2.54)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "9f134e96-d869-41c6-8913-80be80b1449d")
+	)
+	(fp_circle
+		(center 0 2.54)
+		(end 1.75 2.54)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "47ea724e-0edc-434b-95b9-4c86c9c175bb")
+	)
+	(fp_circle
+		(center 0 2.54)
+		(end 2 2.54)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "e9f5015b-baa4-4cb5-934c-dcf3bafe1ce9")
+	)
+	(fp_rect
+		(start -1.25 2.14)
+		(end 1.25 2.94)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "21307892-5e6b-408a-a5e1-6ef232fc164a")
+	)
+	(fp_circle
+		(center 0 2.54)
+		(end 1.6 2.54)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "95b83cad-beee-4311-98e2-0871ec3bada2")
+	)
+	(fp_text user "GND"
+		(at -3.4 -2.54 180)
+		(layer "F.SilkS")
+		(uuid "58281fd2-9662-4c86-9766-07e71992a7eb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "CAL"
+		(at -3.4 2.54 180)
+		(layer "F.SilkS")
+		(uuid "b8c0ce7b-7c98-4b73-8298-03a1904c9e0f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "aec5eb77-b1d3-4262-889c-080c1bc3d6f2")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.09)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 -2.54)
+		(size 2.8 2.8)
+		(drill 1.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "7e28e7a6-0e38-4e22-976d-834297230b1f")
+	)
+	(pad "2" thru_hole circle
+		(at 0 2.54)
+		(size 2.8 2.8)
+		(drill 1.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "5258b8e5-1caf-4569-b41c-13f44b77301e")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/TestPoint.3dshapes/TestPoint_Keystone_5010-5014_Multipurpose.step"
+		(offset
+			(xyz 0 2.54 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(model "${KICAD10_3DMODEL_DIR}/TestPoint.3dshapes/TestPoint_Keystone_5010-5014_Multipurpose.step"
+		(offset
+			(xyz 0 -2.54 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
